@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>ISQ Smart Culinary Intelligence</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- GOOGLE FONT (ELEGAN) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- ICON -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CUSTOM CSS -->
+  <link rel="stylesheet" href="TA.css">
+</head>
+<body>
+
+<!-- ================= LOADING SCREEN ================= -->
+<div id="preloader">
+  <div class="loader-circle"></div>
+  <p>Initializing Culinary Intelligence...</p>
+</div>
+
+<!-- ================= NAVBAR PREMIUM ================= -->
+<nav class="navbar navbar-expand-lg fixed-top isq-navbar">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">
+      <span class="brand-gold">ISQ</span>
+      <small>Smart Culinary</small>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#isqNav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="isqNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link nav-anim" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link nav-anim" href="#explore">Explore</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link nav-anim" href="#search">Smart Search</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link nav-anim" href="#inventory">Inventory</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link nav-anim" href="#api">Live API</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+
+  <!-- GARIS EMAS ANIMASI -->
+  <div class="nav-gold-line"></div>
+</nav>
+<!-- ================= HERO / OPENING ================= -->
+<section id="home" class="hero-isq">
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content text-center">
+    <h1 class="hero-title">
+      ISQ <span>Smart Culinary Intelligence</span>
+    </h1>
+
+    <p class="hero-tagline">
+      Intelligent Menu Discovery • Inventory Control • Live Culinary Data
+    </p>
+
+    <div class="hero-divider"></div>
+
+    <p class="hero-desc">
+      Platform kuliner cerdas yang menggabungkan <strong>JavaScript</strong>,
+      <strong>jQuery</strong>, <strong>DOM Manipulation</strong>,
+      dan <strong>AJAX API</strong> dalam satu sistem modern berkelas.
+    </p>
+
+    <div class="hero-action">
+      <button id="btnExplore" class="btn btn-gold">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Explore Intelligence
+      </button>
+
+      <button id="btnScroll" class="btn btn-outline-gold">
+        <i class="fa-solid fa-chevron-down"></i>
+        Scroll
+      </button>
+    </div>
+  </div>
+  <div class="hero-intel-cards">
+
+  <div class="intel-card">
+    <i class="fa-solid fa-globe"></i>
+    <h6>Global Culinary Data</h6>
+    <p>Realtime dishes from all regions</p>
+  </div>
+
+  <div class="intel-card highlight">
+    <i class="fa-solid fa-brain"></i>
+    <h6>Smart Intelligence</h6>
+    <p>AI-like menu discovery system</p>
+  </div>
+
+  <div class="intel-card">
+    <i class="fa-solid fa-boxes-stacked"></i>
+    <h6>Inventory Control</h6>
+    <p>Dynamic DOM-based stock system</p>
+  </div>
+
+</div>
+
+
+  <!-- ORNAMEN EMAS GERAK -->
+  <div class="gold-particle gold-1"></div>
+  <div class="gold-particle gold-2"></div>
+  <div class="gold-particle gold-3"></div>
+</section>
+<!-- ================= EXPLORE SYSTEM ================= -->
+<section id="explore" class="section-dark">
+  <div class="container">
+
+    <div class="section-header text-center">
+      <h2 class="section-title">
+        Explore <span>Culinary Intelligence</span>
+      </h2>
+      <p class="section-subtitle">
+        Sistem cerdas yang bekerja secara real-time menggunakan manipulasi DOM,
+        AJAX API, dan logika JavaScript modern
+      </p>
+    </div>
+
+    <div class="row g-4 mt-5">
+
+      <div class="col-md-4">
+        <div class="feature-card reveal">
+          <i class="fa-solid fa-brain"></i>
+          <h5>Smart Menu Analysis</h5>
+          <p>
+            Sistem menganalisis menu berdasarkan input pengguna dan data API
+            untuk menampilkan hasil yang relevan secara instan.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card reveal">
+          <i class="fa-solid fa-layer-group"></i>
+          <h5>Dynamic DOM Rendering</h5>
+          <p>
+            Seluruh konten ditampilkan secara dinamis menggunakan manipulasi DOM
+            tanpa reload halaman.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card reveal">
+          <i class="fa-solid fa-satellite-dish"></i>
+          <h5>Live API Integration</h5>
+          <p>
+            Data menu dan inventaris diambil secara asinkron dari API eksternal
+            menggunakan AJAX.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ================= SMART SEARCH ================= -->
+<section id="search" class="section-soft">
+  <div class="container">
+
+    <div class="section-header text-center">
+      <h2 class="section-title">
+        Smart <span>Menu Search</span>
+      </h2>
+      <p class="section-subtitle">
+        Cari menu secara real-time menggunakan intelligent keyword matching
+      </p>
+    </div>
+
+    <div class="search-panel mx-auto mt-5">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-input"
+        placeholder="Ketik menu... contoh: beef teppanyaki"
+      >
+
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    </div>
+
+    <div id="searchResult" class="row g-4 mt-4">
+      <!-- HASIL SEARCH DARI DOM -->
+    </div>
+
+  </div>
+</section>
+<!-- ================= INVENTORY ================= -->
+<section id="inventory" class="section-dark">
+  <div class="container">
+
+    <div class="section-header text-center">
+      <h2 class="section-title">
+        Inventory <span>Intelligence</span>
+      </h2>
+      <p class="section-subtitle">
+        Sistem pengelolaan bahan baku berbasis JavaScript & DOM
+      </p>
+    </div>
+
+    <div class="inventory-form mt-5">
+      <div class="row g-3">
+
+        <div class="col-md-4">
+          <input id="itemName" class="form-control isq-input" placeholder="Nama Bahan">
+        </div>
+
+        <div class="col-md-3">
+          <input id="itemStock" type="number" class="form-control isq-input" placeholder="Jumlah">
+        </div>
+
+        <div class="col-md-3">
+          <input id="itemUnit" class="form-control isq-input" placeholder="Satuan (kg / pcs)">
+        </div>
+
+        <div class="col-md-2">
+          <button id="addItem" class="btn btn-gold w-100">
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="inventory-table mt-4">
+      <table class="table table-dark table-hover">
+        <thead>
+          <tr>
+            <th>Bahan</th>
+            <th>Jumlah</th>
+            <th>Satuan</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="inventoryList">
+          <!-- DATA DARI DOM -->
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+<!-- ================= LIVE API ================= -->
+<section id="api" class="section-soft">
+  <div class="container">
+
+    <div class="section-header text-center">
+      <h2 class="section-title">
+        Live <span>Culinary API</span>
+      </h2>
+      <p class="section-subtitle">
+        Simulasi data menu real-time dari server eksternal
+      </p>
+    </div>
+
+    <div class="text-center mt-4">
+      <button id="loadApi" class="btn btn-outline-gold">
+        <i class="fa-solid fa-cloud-arrow-down"></i>
+        Load Culinary Data
+      </button>
+    </div>
+
+    <div id="apiResult" class="row g-4 mt-5">
+      <!-- DATA API MASUK SINI -->
+    </div>
+
+  </div>
+</section>
+<footer class="isq-footer text-center">
+  <p>
+    © 2026 — <strong>ISQ Smart Culinary Intelligence</strong><br>
+    Final Project JavaScript, jQuery, DOM & AJAX
+  </p>
+</footer>
+
+<!-- JQUERY -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- BOOTSTRAP -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CUSTOM JS -->
+<script src="TA.js"></script>
+
+</body>
+</html>

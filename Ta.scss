@@ -1,0 +1,326 @@
+/* ======================================================
+   ISQ SMART CULINARY INTELLIGENCE
+   TA.css — PREMIUM DARK GOLD EDITION
+====================================================== */
+
+/* ---------- RESET & BASE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* ---------- PRELOADER ---------- */
+#preloader {
+  position: fixed;
+  inset: 0;
+  background: #020617;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.loader-circle {
+  width: 60px;
+  height: 60px;
+  border: 4px solid rgba(255,215,0,0.2);
+  border-top: 4px solid gold;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+#preloader p {
+  margin-top: 15px;
+  color: gold;
+  letter-spacing: 1px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- NAVBAR ---------- */
+.isq-navbar {
+  background: rgba(2,6,23,0.85);
+  backdrop-filter: blur(10px);
+  padding: 14px 0;
+  transition: 0.4s;
+}
+
+.isq-navbar.nav-scrolled {
+  box-shadow: 0 8px 30px rgba(255,215,0,0.15);
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  color: gold;
+  font-size: 24px;
+}
+
+.navbar-brand small {
+  display: block;
+  font-size: 12px;
+  color: #cbd5f5;
+}
+
+.nav-link {
+  color: #e5e7eb !important;
+  margin-left: 18px;
+  position: relative;
+  font-weight: 500;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, gold, #facc15);
+  transition: 0.4s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ---------- HERO ---------- */
+.hero-isq {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(0,0,0,0.85), rgba(2,6,23,0.9));
+}
+
+.hero-content {
+  position: relative;
+  max-width: 900px;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  color: gold;
+}
+
+.hero-title span {
+  color: #fde68a;
+}
+
+.hero-tagline {
+  margin-top: 15px;
+  color: #cbd5f5;
+  letter-spacing: 1px;
+}
+
+.hero-desc {
+  margin: 20px auto;
+  max-width: 700px;
+  color: #e5e7eb;
+}
+
+.hero-action .btn {
+  margin: 10px;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-gold {
+  background: linear-gradient(135deg, gold, #facc15);
+  border: none;
+  color: #020617;
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255,215,0,0.4);
+}
+
+.btn-outline-gold {
+  border: 1px solid gold;
+  color: gold;
+  padding: 12px 26px;
+  border-radius: 30px;
+  background: transparent;
+}
+
+.btn-outline-gold:hover {
+  background: gold;
+  color: #020617;
+}
+
+/* ---------- SECTIONS ---------- */
+.section-dark {
+  padding: 100px 0;
+  background: #020617;
+}
+
+.section-soft {
+  padding: 100px 0;
+  background: #020617;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  color: gold;
+  font-size: 38px;
+}
+
+.section-title span {
+  color: #fde68a;
+}
+
+.section-subtitle {
+  color: #94a3b8;
+  max-width: 700px;
+  margin: 10px auto 0;
+}
+
+/* ---------- FEATURE CARDS ---------- */
+.feature-card {
+  background: rgba(15,23,42,0.9);
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  transition: 0.4s;
+}
+
+.feature-card i {
+  font-size: 36px;
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(255,215,0,0.2);
+}
+
+/* ---------- SEARCH ---------- */
+.search-panel {
+  position: relative;
+  max-width: 500px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 16px 50px 16px 20px;
+  border-radius: 40px;
+  border: none;
+  background: rgba(15,23,42,0.9);
+  color: white;
+}
+
+.search-icon {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gold;
+}
+
+/* ---------- MENU & API CARDS ---------- */
+.menu-card,
+.api-card {
+  background: rgba(15,23,42,0.9);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.menu-card:hover,
+.api-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(255,215,0,0.25);
+}
+
+.menu-image img,
+.api-img img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-content,
+.api-body {
+  padding: 20px;
+}
+
+.menu-category,
+.api-region {
+  color: gold;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* ---------- INVENTORY ---------- */
+.isq-input {
+  background: rgba(15,23,42,0.9);
+  border: none;
+  color: white;
+}
+
+.isq-input::placeholder {
+  color: #94a3b8;
+}
+
+.table-dark {
+  background: rgba(15,23,42,0.9);
+}
+
+/* ---------- ANIMATIONS ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-search {
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.animate-api {
+  animation: fadeUp 0.7s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- FOOTER ---------- */
+.isq-footer {
+  padding: 40px 0;
+  background: #020617;
+  color: #94a3b8;
+}
